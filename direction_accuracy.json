@@ -90,9 +90,28 @@
    },
    "tomorrow_direction": "위(상승·반등) — 5,250 지지, 6,200 다이렉트 유지, 월요일장",
    "tomorrow_target_date": "2026-12-07",
-   "tomorrow_actual": null,
+   "tomorrow_actual": {
+    "kospi_close": 5223.94,
+    "change_pct": -0.34,
+    "result": "미적중(상승·반등 전망, 실제 -0.34% 약보합)"
+   },
    "counted_in_cumulative": false,
    "note": "12/3에 예상한 '보합~약상승'은 실제 -5.01%로 미적중. 12/4 당일 방향(하락)은 승태 님 코멘트와 일치. 12/7 전망은 단일 방향(위)이라 마감 후 누적 집계 대상. 블로그·영상에는 누적 적중률 표기를 넣지 않는다(11/27 지시)."
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "월",
+   "today_direction": "보합~약하락(보안 절대강세, LG엔솔 사이버공격 경각심)",
+   "today_actual": {
+    "kospi_close": 5223.94,
+    "change_pct": -0.34,
+    "result": "적중"
+   },
+   "tomorrow_direction": "위(약상승~중상승) — 장 초반 10시까지 역방향 주의, 만기 D-3",
+   "tomorrow_target_date": "2026-12-08",
+   "tomorrow_actual": null,
+   "counted_in_cumulative": false,
+   "note": "12/4 '상승·반등' 전망은 12/7 실제 -0.34%로 미적중. 12/7 당일 방향(보합~약하락)은 적중. 12/8 전망은 단일 방향(위). 블로그·영상에는 누적 적중률 표기를 넣지 않는다(11/27 지시)."
   }
  ]
 }
